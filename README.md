@@ -121,3 +121,13 @@ Once configured, ask your assistant, for example:
 - "Use `classify_product` to …"
 - "Use `audit_annex_i` to …"
 - "Use `sbom_skeleton` to …"
+
+## Optional evidence export
+
+For a product review, inspect the available records and their dates before ordering a machine-readable evidence file.
+
+1. [Preview the Council of AI records for free](https://councilof.ai/api/evidence-bundle?obligation=cra). Check the scope, card dates and gaps.
+2. [Request a live x402 quote for the OSCAL bundle](https://councilof.ai/api/evidence-bundle?obligation=cra&bundle=1). An unpaid GET returns HTTP 402. Opening the link does not transfer funds.
+3. If the records are useful, review the amount, recipient and network in the challenge. Only retry with an authorised x402 client after approving the payment. [Buyer guide](https://councilof.ai/x402-buyer-guide.html)
+
+The export is a separate Council of AI service. It assembles existing evidence and does not certify compliance or validate credentials. No purchase is required to use this repository.
